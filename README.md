@@ -59,8 +59,6 @@ The backend is powered by json-server and runs locally.
 Base URL:
 http://localhost:3001
 
-markdown
-Kodu kopyala
 
 Available API endpoints:
 - `/programs`
